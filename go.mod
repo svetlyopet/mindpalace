@@ -1,6 +1,6 @@
 module github.com/svetlyopet/mindpalace
 
-go 1.26.10
+go 1.26.12
 
 require (
 	codeberg.org/readeck/go-readability/v2 v2.1.3
